@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY,
+  name TEXT,
+  coins INTEGER NOT NULL,
+  last_spin INTEGER NOT NULL DEFAULT 0,
+  luck_until INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS blackjack_games (
+  user_id INTEGER PRIMARY KEY,
+  game_json TEXT NOT NULL
+);
