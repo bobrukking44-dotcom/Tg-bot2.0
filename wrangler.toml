@@ -1,8 +1,8 @@
-name = "tg-bot"
+name = "my-tg-bot"
 main = "main.js"
-compatibility_date = "2026-12-10"
+compatibility_date = "2026-12-01"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "casino"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_name = "casino-db"
+database_id = "4aff9100-1162-44eb-9804-1d33ce95fa43"
